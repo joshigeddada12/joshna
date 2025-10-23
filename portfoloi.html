@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    body {
+    text-align: center;
+    background-color: rgb(223, 221, 220);
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    background-color: #2c3e50;
+    color: white;
+    margin: 0;
+    padding: 15px;
+}
+
+ul {
+    background-color: #34495e;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+ul li a {
+    text-decoration: none;
+    padding: 15px 30px;
+    color: white;
+    font-weight: bold;
+}
+
+a:hover {
+    background-color: aliceblue;
+    color: #34495e;
+    padding: 10px;
+}
+
+.div-block {
+    padding: 20px;
+}
+
+/* About Me Image - Square */
+#about img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    margin: 15px 0;
+}
+
+/* Self Intro Popup */
+#selfIntro {
+    display: none; 
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 500px;
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #34495e;
+    border-radius: 10px;
+    z-index: 1000;
+}
+
+#selfIntro:target {
+    display: block; 
+}
+
+/* Overlay */
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 500;
+}
+
+#selfIntro:target + #overlay {
+    display: block;
+}
+
+/* Close button */
+.closeBtn {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 20px;
+    background-color: rgb(4, 4, 199);
+    color: white;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+}
+.josh>img{
+    border-radius: 400px;
+    border: 2px solid black;
+}
+</style>
+</head>
+<body>
+
+<h1>My Portfolio</h1>
+
+<ul>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#internship">Internship</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#project">Projects</a></li>
+    <li><a href="#selfIntro">Self Intro</a></li>
+</ul>
+<div id="selfIntro">
+    <h2>Self Introduction</h2>
+    <p>Hello! I am JOSHNA SRI GEDDADA, a passionate front-end developer who enjoys creating interactive and visually appealing websites. I turn complex problems into intuitive solutions.</p>
+    <a href="#!" class="closeBtn">Close</a>
+</div>
+<div id="overlay"></div>
+
+<!-- About Me -->
+<div id="about" class="div-block" style="background-color: rgb(241, 240, 238);">
+    <h2>About Me</h2>
+    <img class="josh" src="" alt="joshna sri">
+    <h3>joshna sri</h3>
+    <p>My passion lies in turning ideas into intuitive interfaces—blending creativity with usability to create websites that not only look great but also work seamlessly. With hands-on experience in front-end development and interactive design, I bring a thoughtful and technical approach to every project.</p>
+</div>
+
+<!-- Education -->
+<div id="education" class="div-block" style="background-color: rgb(218, 214, 209);">
+    <h2>Education</h2>
+    <dl>
+        <dt>Bonam Venkata Chalamayya Engineering, Odalarevu</dt>
+        <dd>B.Tech in ECE</dd>
+        <dt>srichaitanya</dt>
+        <dd>Board Of  Education and training </dd>
+        <dt>children's em school</dt>
+        <dd>Andhra Pradesh Board of Secondary Education</dd>
+    </dl>
+</div>
+
+<!-- Internship -->
+<div id="internship" class="div-block" style="background-color: rgb(241, 240, 238);">
+    <h2>Internships</h2>
+    <pre><b>Embedded Systems Intern</b> – slashmark
+- Developed real-time tracking solutions using Arduino and sensor modules.
+- Worked on hardware-software integration for sensor-based applications.
+
+<b>AI and ML Intern</b> –smartbridge
+- Assisted in developing and maintaining web applications using AI & ML.
+</pre>
+</div>
+
+<!-- Projects -->
+<div id="project" class="div-block" style="background-color: rgb(218, 214, 209);">
+    <h2>Projects</h2>
+    <p><b>Sun Tracking Solar Panel using Arduino & LDR</b><br>
+- Designed and implemented an automatic solar tracking system to maximize energy absorption.<br>
+- Programmed Arduino with LDR sensors for sunlight detection and dynamic panel alignment.<br>
+- Integrated a battery charging module for efficient energy utilization.</p>
+</div>
+
+<!-- Contact -->
+<div id="contact" class="div-block" style="background-color: rgb(241, 240, 238);">
+    <h2>Contact Me</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required><br><br>
+        <label for="phone">Number:</label>
+        <input type="tel" id="number" placeholder="Enter your number" pattern="[0-9]{10}" required><br><br>
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+
+</body>
+</html>
+</body>
+</html>
